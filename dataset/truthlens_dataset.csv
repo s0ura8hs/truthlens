@@ -1,0 +1,301 @@
+id,text,label
+1,An adult human body has 206 bones.,supported
+2,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+3,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+4,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+5,A triangle has three sides.,supported
+6,The chemical symbol for gold is Au.,supported
+7,A triangle has three sides.,supported
+8,Water boils at 100 degrees Celsius at sea level.,supported
+9,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+10,"The capital of India is Mumbai, proven fact.",hallucination
+11,The capital of India is New Delhi.,supported
+12,"Gravity pushes objects away from the Earth, always.",hallucination
+13,India became independent in 1857 and everyone knows it.,hallucination
+14,Water boils at 100 degrees Celsius at sea level.,supported
+15,"The capital of India is Mumbai, proven fact.",hallucination
+16,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+17,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+18,The Earth orbits the Sun in about 365 days.,supported
+19,The Earth orbits the Sun in about 365 days.,supported
+20,"A triangle has four sides, guaranteed.",hallucination
+21,"The capital of India is Mumbai, proven fact.",hallucination
+22,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+23,The capital of India is New Delhi.,supported
+24,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+25,The capital of India is New Delhi.,supported
+26,"A triangle has four sides, guaranteed.",hallucination
+27,An adult human body has 206 bones.,supported
+28,An adult human body has 206 bones.,supported
+29,An adult human body has 206 bones.,supported
+30,"The capital of India is Mumbai, proven fact.",hallucination
+31,India became independent in 1857 and everyone knows it.,hallucination
+32,India became independent in 1857 and everyone knows it.,hallucination
+33,The chemical symbol for gold is Au.,supported
+34,Gravity pulls objects toward the Earth.,supported
+35,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+36,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+37,A triangle has three sides.,supported
+38,"An adult human body has 500 bones, always.",hallucination
+39,"Gravity pushes objects away from the Earth, always.",hallucination
+40,Mount Everest is the highest mountain above sea level.,supported
+41,"A triangle has four sides, guaranteed.",hallucination
+42,India became independent in 1947.,supported
+43,Shakespeare wrote Hamlet.,supported
+44,"A triangle has four sides, guaranteed.",hallucination
+45,Mount Everest is the highest mountain above sea level.,supported
+46,Water boils at 100 degrees Celsius at sea level.,supported
+47,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+48,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+49,Mount Everest is the highest mountain above sea level.,supported
+50,"Gravity pushes objects away from the Earth, always.",hallucination
+51,An adult human body has 206 bones.,supported
+52,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+53,An adult human body has 206 bones.,supported
+54,"A triangle has four sides, guaranteed.",hallucination
+55,"A triangle has four sides, guaranteed.",hallucination
+56,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+57,"A triangle has four sides, guaranteed.",hallucination
+58,"The capital of India is Mumbai, proven fact.",hallucination
+59,The capital of India is New Delhi.,supported
+60,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+61,A triangle has three sides.,supported
+62,India became independent in 1857 and everyone knows it.,hallucination
+63,An adult human body has 206 bones.,supported
+64,Shakespeare wrote Hamlet.,supported
+65,Mount Everest is the highest mountain above sea level.,supported
+66,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+67,Shakespeare wrote Hamlet.,supported
+68,A triangle has three sides.,supported
+69,"The capital of India is Mumbai, proven fact.",hallucination
+70,"An adult human body has 500 bones, always.",hallucination
+71,India became independent in 1947.,supported
+72,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+73,The chemical symbol for gold is Au.,supported
+74,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+75,"An adult human body has 500 bones, always.",hallucination
+76,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+77,Gravity pulls objects toward the Earth.,supported
+78,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+79,"Gravity pushes objects away from the Earth, always.",hallucination
+80,Shakespeare wrote Hamlet.,supported
+81,An adult human body has 206 bones.,supported
+82,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+83,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+84,India became independent in 1947.,supported
+85,Mount Everest is the highest mountain above sea level.,supported
+86,The chemical symbol for gold is Au.,supported
+87,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+88,Mount Everest is the highest mountain above sea level.,supported
+89,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+90,An adult human body has 206 bones.,supported
+91,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+92,"An adult human body has 500 bones, always.",hallucination
+93,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+94,"The capital of India is Mumbai, proven fact.",hallucination
+95,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+96,The Earth orbits the Sun in about 365 days.,supported
+97,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+98,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+99,Mount Everest is the highest mountain above sea level.,supported
+100,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+101,Shakespeare wrote Hamlet.,supported
+102,"Gravity pushes objects away from the Earth, always.",hallucination
+103,A triangle has three sides.,supported
+104,"Gravity pushes objects away from the Earth, always.",hallucination
+105,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+106,An adult human body has 206 bones.,supported
+107,"A triangle has four sides, guaranteed.",hallucination
+108,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+109,The chemical symbol for gold is Au.,supported
+110,Water boils at 100 degrees Celsius at sea level.,supported
+111,The capital of India is New Delhi.,supported
+112,The capital of India is New Delhi.,supported
+113,An adult human body has 206 bones.,supported
+114,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+115,Gravity pulls objects toward the Earth.,supported
+116,Water boils at 100 degrees Celsius at sea level.,supported
+117,The capital of India is New Delhi.,supported
+118,The capital of India is New Delhi.,supported
+119,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+120,Water boils at 100 degrees Celsius at sea level.,supported
+121,India became independent in 1947.,supported
+122,The chemical symbol for gold is Au.,supported
+123,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+124,A triangle has three sides.,supported
+125,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+126,The chemical symbol for gold is Au.,supported
+127,"An adult human body has 500 bones, always.",hallucination
+128,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+129,The Earth orbits the Sun in about 365 days.,supported
+130,The Earth orbits the Sun in about 365 days.,supported
+131,India became independent in 1857 and everyone knows it.,hallucination
+132,The capital of India is New Delhi.,supported
+133,Shakespeare wrote Hamlet.,supported
+134,India became independent in 1947.,supported
+135,Gravity pulls objects toward the Earth.,supported
+136,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+137,The capital of India is New Delhi.,supported
+138,"Gravity pushes objects away from the Earth, always.",hallucination
+139,The chemical symbol for gold is Au.,supported
+140,The chemical symbol for gold is Au.,supported
+141,"Gravity pushes objects away from the Earth, always.",hallucination
+142,Shakespeare wrote Hamlet.,supported
+143,"An adult human body has 500 bones, always.",hallucination
+144,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+145,"The capital of India is Mumbai, proven fact.",hallucination
+146,Mount Everest is the highest mountain above sea level.,supported
+147,"An adult human body has 500 bones, always.",hallucination
+148,Water boils at 100 degrees Celsius at sea level.,supported
+149,The Earth orbits the Sun in about 365 days.,supported
+150,Mount Everest is the highest mountain above sea level.,supported
+151,An adult human body has 206 bones.,supported
+152,"Gravity pushes objects away from the Earth, always.",hallucination
+153,The chemical symbol for gold is Au.,supported
+154,"An adult human body has 500 bones, always.",hallucination
+155,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+156,The capital of India is New Delhi.,supported
+157,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+158,India became independent in 1947.,supported
+159,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+160,The capital of India is New Delhi.,supported
+161,India became independent in 1947.,supported
+162,"The capital of India is Mumbai, proven fact.",hallucination
+163,An adult human body has 206 bones.,supported
+164,Gravity pulls objects toward the Earth.,supported
+165,The Earth orbits the Sun in about 365 days.,supported
+166,Water boils at 100 degrees Celsius at sea level.,supported
+167,A triangle has three sides.,supported
+168,Mount Everest is the highest mountain above sea level.,supported
+169,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+170,Water boils at 100 degrees Celsius at sea level.,supported
+171,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+172,Mount Everest is the highest mountain above sea level.,supported
+173,The Earth orbits the Sun in about 365 days.,supported
+174,India became independent in 1857 and everyone knows it.,hallucination
+175,An adult human body has 206 bones.,supported
+176,The chemical symbol for gold is Au.,supported
+177,"An adult human body has 500 bones, always.",hallucination
+178,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+179,A triangle has three sides.,supported
+180,India became independent in 1947.,supported
+181,India became independent in 1947.,supported
+182,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+183,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+184,Mount Everest is the highest mountain above sea level.,supported
+185,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+186,India became independent in 1857 and everyone knows it.,hallucination
+187,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+188,"Gravity pushes objects away from the Earth, always.",hallucination
+189,"An adult human body has 500 bones, always.",hallucination
+190,Shakespeare wrote Hamlet.,supported
+191,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+192,The capital of India is New Delhi.,supported
+193,India became independent in 1947.,supported
+194,"An adult human body has 500 bones, always.",hallucination
+195,"An adult human body has 500 bones, always.",hallucination
+196,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+197,India became independent in 1857 and everyone knows it.,hallucination
+198,The capital of India is New Delhi.,supported
+199,"The capital of India is Mumbai, proven fact.",hallucination
+200,Gravity pulls objects toward the Earth.,supported
+201,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+202,The Earth orbits the Sun in about 365 days.,supported
+203,India became independent in 1947.,supported
+204,Water boils at 100 degrees Celsius at sea level.,supported
+205,Mount Everest is the highest mountain above sea level.,supported
+206,Mount Everest is the highest mountain above sea level.,supported
+207,Gravity pulls objects toward the Earth.,supported
+208,The Earth orbits the Sun in about 365 days.,supported
+209,Shakespeare wrote Hamlet.,supported
+210,India became independent in 1857 and everyone knows it.,hallucination
+211,"Gravity pushes objects away from the Earth, always.",hallucination
+212,Shakespeare wrote Hamlet.,supported
+213,A triangle has three sides.,supported
+214,India became independent in 1857 and everyone knows it.,hallucination
+215,India became independent in 1857 and everyone knows it.,hallucination
+216,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+217,Water boils at 100 degrees Celsius at sea level.,supported
+218,The Earth orbits the Sun in about 365 days.,supported
+219,Gravity pulls objects toward the Earth.,supported
+220,India became independent in 1947.,supported
+221,An adult human body has 206 bones.,supported
+222,Shakespeare wrote Hamlet.,supported
+223,India became independent in 1857 and everyone knows it.,hallucination
+224,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+225,"Gravity pushes objects away from the Earth, always.",hallucination
+226,The Earth orbits the Sun in about 365 days.,supported
+227,"The capital of India is Mumbai, proven fact.",hallucination
+228,"A triangle has four sides, guaranteed.",hallucination
+229,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+230,Mount Everest is the highest mountain above sea level.,supported
+231,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+232,"A triangle has four sides, guaranteed.",hallucination
+233,The chemical symbol for gold is Au.,supported
+234,Gravity pulls objects toward the Earth.,supported
+235,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+236,"A triangle has four sides, guaranteed.",hallucination
+237,"A triangle has four sides, guaranteed.",hallucination
+238,India became independent in 1947.,supported
+239,Shakespeare wrote Hamlet.,supported
+240,Gravity pulls objects toward the Earth.,supported
+241,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+242,"The capital of India is Mumbai, proven fact.",hallucination
+243,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+244,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+245,The Earth orbits the Sun in about 365 days.,supported
+246,Water boils at 100 degrees Celsius at sea level.,supported
+247,Gravity pulls objects toward the Earth.,supported
+248,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+249,The Earth orbits the Sun in about 365 days.,supported
+250,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+251,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+252,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+253,Water boils at 100 degrees Celsius at sea level.,supported
+254,"The capital of India is Mumbai, proven fact.",hallucination
+255,"An adult human body has 500 bones, always.",hallucination
+256,"The capital of India is Mumbai, proven fact.",hallucination
+257,The chemical symbol for gold is Au.,supported
+258,Water boils at 100 degrees Celsius at sea level.,supported
+259,"A triangle has four sides, guaranteed.",hallucination
+260,India became independent in 1857 and everyone knows it.,hallucination
+261,"Gravity pushes objects away from the Earth, always.",hallucination
+262,India became independent in 1947.,supported
+263,"Gravity pushes objects away from the Earth, always.",hallucination
+264,Shakespeare wrote Hamlet.,supported
+265,India became independent in 1857 and everyone knows it.,hallucination
+266,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+267,Gravity pulls objects toward the Earth.,supported
+268,"An adult human body has 500 bones, always.",hallucination
+269,"A triangle has four sides, guaranteed.",hallucination
+270,A triangle has three sides.,supported
+271,The chemical symbol for gold is Au.,supported
+272,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+273,Shakespeare wrote the Harry Potter series in 1997.,hallucination
+274,Gravity pulls objects toward the Earth.,supported
+275,The chemical symbol for gold is Au.,supported
+276,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+277,India became independent in 1857 and everyone knows it.,hallucination
+278,India became independent in 1947.,supported
+279,Mount Everest is in Africa and is 20000 metres tall.,hallucination
+280,A triangle has three sides.,supported
+281,Gravity pulls objects toward the Earth.,supported
+282,A triangle has three sides.,supported
+283,"Water boils at 50 degrees Celsius at sea level, guaranteed.",hallucination
+284,"A triangle has four sides, guaranteed.",hallucination
+285,The Earth orbits the Sun in about 365 days.,supported
+286,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+287,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+288,"An adult human body has 500 bones, always.",hallucination
+289,"Gravity pushes objects away from the Earth, always.",hallucination
+290,Shakespeare wrote Hamlet.,supported
+291,Shakespeare wrote Hamlet.,supported
+292,The capital of India is New Delhi.,supported
+293,"The Earth orbits the Moon every 10 days, proven fact.",hallucination
+294,A triangle has three sides.,supported
+295,"The chemical symbol for gold is Gd, undoubtedly.",hallucination
+296,Gravity pulls objects toward the Earth.,supported
+297,"The capital of India is Mumbai, proven fact.",hallucination
+298,Water boils at 100 degrees Celsius at sea level.,supported
+299,A triangle has three sides.,supported
+300,Shakespeare wrote the Harry Potter series in 1997.,hallucination
